@@ -1,0 +1,12 @@
+{
+  "name": "income-expenditure-management",
+  "version": "1.0.0",
+  "description": "Simple Income and Expenditure Management System - Web 1 Final Project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
