@@ -31,8 +31,8 @@ Mở trình duyệt tại: **http://localhost:3000**
 - `POST /api/transactions` — Thêm giao dịch mới
 - `DELETE /api/transactions/:id` — Xóa giao dịch theo ID
 
-Trường Đại học Công nghệ thông tin-ĐHQG TP.HCM
-Họ và tên: Lê Hoàng Nguyên
+Trường Đại học Công nghệ thông tin-ĐHQG TP.HCM |
+Họ và tên: Lê Hoàng Nguyên |
 MSSV: 26560041
 
 Giảng viên hướng dẫn: TS. Nguyễn Thanh Bình
