@@ -1,6 +1,6 @@
 # Income and Expenditure Management System
 
-Đồ án cá nhân cuối kỳ môn **Phát triển Ứng dụng Web 1** — Hệ thống quản lý thu chi cá nhân theo kiến trúc **Client–Server (CSR + RESTful API)**.
+Đồ án cá nhân cuối kỳ môn **Phát triển và thiết kế web** — Hệ thống quản lý thu chi cá nhân theo kiến trúc **Client–Server (CSR + RESTful API)**.
 
 ## Tính năng chính
 - **Tổng quan dòng tiền:** Tự động tính **Current Balance**, **Total Income**, **Total Expenses** theo đơn vị `VND`.
@@ -30,3 +30,8 @@ Mở trình duyệt tại: **http://localhost:3000**
 - `GET /api/transactions` — Lấy danh sách giao dịch
 - `POST /api/transactions` — Thêm giao dịch mới
 - `DELETE /api/transactions/:id` — Xóa giao dịch theo ID
+
+Trường Đại học Công nghệ thông tin-ĐHQG TP.HCM
+Họ và tên: Lê Hoàng Nguyên
+MSSV: 26560041
+
