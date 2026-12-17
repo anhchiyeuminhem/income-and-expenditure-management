@@ -1,38 +1,40 @@
 # Income and Expenditure Management System
 
-Đồ án cá nhân cuối kỳ môn **Phát triển và thiết kế web** — Hệ thống quản lý thu chi cá nhân theo kiến trúc **Client–Server (CSR + RESTful API)**.
+Final individual project for the **Web Design and Development** course — a personal income and expenditure management web application built with a **Client–Server (CSR + RESTful API)** architecture.
 
-## Tính năng chính
-- **Tổng quan dòng tiền:** Tự động tính **Current Balance**, **Total Income**, **Total Expenses** theo đơn vị `VND`.
-- **Quản lý giao dịch:** Thêm khoản thu/chi mới, xóa giao dịch theo ID, lưu trữ bền vững vào `transactions.json`.
-- **Tra cứu & Lọc tức thì:** Tìm kiếm theo mô tả/danh mục và lọc theo loại `Income` / `Expense`.
-- **Responsive UI:** Giao diện tự động co giãn trên cả máy tính và điện thoại.
+## Key Features
+- **Cash Flow Overview:** Automatically calculates **Current Balance**, **Total Income**, and **Total Expenses** in `VND`.
+- **Transaction Management:** Add new income/expense entries, delete transactions by ID, and persist data reliably in `transactions.json`.
+- **Instant Search & Filter:** Search by description/category and filter by transaction type (`Income` / `Expense`).
+- **Responsive UI:** Adapts seamlessly across desktop and mobile screens.
 
-## Cấu trúc thư mục
+## Project Structure
 ```text
-├── index.html          # Giao diện chính (HTML5)
-├── stylesheet.css      # Định dạng & Responsive (CSS3)
-├── app.js              # Xử lý DOM, sự kiện & Fetch API (JavaScript ES6)
-├── server.js           # Máy chủ Node.js + Express RESTful API
-├── transactions.json   # Tệp lưu trữ dữ liệu JSON
-├── package.json        # Khai báo dự án & thư viện Express
-└── Do_An_Web1_Quan_Ly_Thu_Chi.pptx  # Slide báo cáo đồ án
+├── index.html                        # Main user interface (HTML5)
+├── stylesheet.css                    # Styling & responsive layout (CSS3)
+├── app.js                            # DOM manipulation, events & Fetch API (JavaScript ES6)
+├── server.js                         # Node.js + Express RESTful API server
+├── transactions.json                 # Local JSON data storage
+├── package.json                      # Project metadata & Express dependency
+└── Do_An_Web1_Quan_Ly_Thu_Chi.pptx   # Project presentation slides
 ```
 
-## Cài đặt và chạy dự án
+## Installation & Usage
 ```bash
 npm install
 npm start
 ```
-Mở trình duyệt tại: **http://localhost:3000**
+Open your browser at: **http://localhost:3000**
 
 ## RESTful API Endpoints
-- `GET /api/transactions` — Lấy danh sách giao dịch
-- `POST /api/transactions` — Thêm giao dịch mới
-- `DELETE /api/transactions/:id` — Xóa giao dịch theo ID
+- `GET /api/transactions` — Retrieve all transactions
+- `POST /api/transactions` — Create a new transaction
+- `DELETE /api/transactions/:id` — Delete a transaction by ID
 
-Trường Đại học Công nghệ thông tin-ĐHQG TP.HCM |
-Họ và tên: Lê Hoàng Nguyên |
-MSSV: 26560041
+---
 
-Giảng viên hướng dẫn: TS. Nguyễn Thanh Bình
+University of Information Technology – VNU-HCM |
+Student Name: Le Hoang Nguyen |
+Student ID: 26560041
+
+Instructor: Dr. Nguyen Thanh Binh
