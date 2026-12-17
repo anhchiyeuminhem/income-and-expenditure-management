@@ -35,3 +35,4 @@ Trường Đại học Công nghệ thông tin-ĐHQG TP.HCM
 Họ và tên: Lê Hoàng Nguyên
 MSSV: 26560041
 
+Giảng viên hướng dẫn: TS. Nguyễn Thanh Bình
